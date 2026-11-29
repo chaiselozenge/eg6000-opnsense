@@ -1,0 +1,2 @@
+#!/bin/sh
+pgrep -f lcdbutton.sh > /dev/null || daemon -f /root/lcdbutton.sh
